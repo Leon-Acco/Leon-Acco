@@ -47,11 +47,10 @@
 
 **最近更新**
 
-- [Apache Flink 快速入门](https://leon-acco.github.io/2026/02/04/apache-flink-quick-start/) — 独立编写 WordCount、接入 Kafka、使用 MySQL/Redis
-- [SpringAI 开发 MCP-Server（一）](https://leon-acco.github.io/2025/10/27/springai-mcp-server-01/) — 0-1 搭建与实现
-- [设备控制服务](https://leon-acco.github.io/2025/10/31/device-control-service/) — 中心化指令下发平台设计
-- [设备影子服务](https://leon-acco.github.io/2025/10/31/device-shadow-service/) — desired/reported 状态同步
-- [智能体搭建](https://leon-acco.github.io/2025/09/05/agent-building/) — 从核心概念到 HiAgent 实践
+- [车辆物联网数仓 ODS 保留 90 天必要性与容量评估](https://leon-acco.github.io/2026/10/23/ods-retention-90d-assessment/) — 数仓成本优化：必要性分析与容量估算
+- [Flink SQL 系统化学习文档](https://leon-acco.github.io/2026/09/24/flink-sql-learning/) — 系统化整理 Flink SQL 核心概念与实践
+- [设备影子架构演进产品方案](https://leon-acco.github.io/2026/09/16/device-shadow-evolution/) — desired/reported 状态同步的产品演进方案
+- [Obsidian 使用指南](https://leon-acco.github.io/2026/05/20/obsidian-guide/) — 从入门到 AI 重度玩家
 
 👉 更多内容：[语雀知识库](https://www.yuque.com/u22429903) ｜ [掘金](https://juejin.cn/user/4191761160999496) ｜ [思否](https://segmentfault.com/u/acho) ｜ [CSDN](https://blog.csdn.net/Acho_0)
 
